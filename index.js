@@ -32,7 +32,6 @@ async function hentData() {
     const currentRowValues = rows[0].split(",")
     console.log(currentRowValues)
 
-
 }
 hentData();
 
