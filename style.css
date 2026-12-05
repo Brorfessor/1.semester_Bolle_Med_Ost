@@ -1,0 +1,58 @@
+body {
+    background-color: #F7F1E5;
+    font-family: Arial,Helvetica,sans-serif;
+}
+body text{
+    color:black;
+}
+
+body a{
+    color: black
+}
+
+.main-nav{
+    background-color:  #FF642E;
+    display:flex;
+    justify-content: center;
+    margin: 10px;
+    border-radius: 25px;
+}
+.main-nav a{
+    text-decoration: none;
+    width: fit-content;
+    padding:10px;
+    transition:0.7s;
+    opacity:80%;
+}
+.main-nav a:hover{
+    opacity: 100%;
+}
+
+.B\&T\.1{
+    display:flex;
+    justify-content: center;
+}
+
+.B\&T\.1 p{
+    width: 300px;
+    padding:15px;
+    margin:15px;
+}
+
+.B\&T\.1 img{
+    height: 400px;
+    width: 400px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    left: 0;
+    bottom: 15px;
+    width: 100%;
+}
+
+footer a{
+    text-decoration: none;
+}
