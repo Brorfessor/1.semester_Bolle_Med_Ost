@@ -127,12 +127,22 @@ a {
 
 
 footer {
-    text-align: center;
+    width: fit-content;
+    background-color: var(--brand-orange);
+    display: flex;
+    justify-content: center;
     padding: 20px;
     margin-top: auto;
     font-size: 0.9rem;
     color: var(--text-muted);
+    transition: border-radius 0.7s ease;
 }
+
+footer:hover {
+    border-radius: 25px;
+    background-color: var(--brand-orange-hover);
+}
+
 
 footer a:hover {
     text-decoration: underline;
