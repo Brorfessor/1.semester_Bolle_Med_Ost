@@ -48,11 +48,77 @@ async function getData() {
 
 }
 
+// Laver HTML'en for ét kort ud fra ét sted (place).
+// Backticks (`) starter og slutter teksten, og ${...} sætter en værdi ind.
+function createCardHTML(place) {
+
+    // Hvis prisen mangler (null), skriver vi "Pris ukendt" i stedet.
+    let price = "Pris ukendt"
+    if (place.pris_bmo !== null) {
+        price = place.pris_bmo + " kr"
+    }
+
+    return `
+        <article class="card">
+            <div class="top">
+                <h3>${place.navn}</h3>
+                <span>${place.by}</span>
+            </div>
+            <div class="scores">
+                <div class="score">
+                    <span class="label">BMO-score</span>
+                    <span class="value">${place.bmo_score}</span>
+                </div>
+                <div class="score">
+                    <span class="label">KIT-score</span>
+                    <span class="value">${place.kit_score}</span>
+                </div>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <span class="label">Bolle</span>
+                    <span class="value">${place.bolle}</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Smør</span>
+                    <span class="value">${place.smor}</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Ost</span>
+                    <span class="value">${place.ost}</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Kaffe</span>
+                    <span class="value">${place.kaffe}</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Sødt</span>
+                    <span class="value">${place.sodt}</span>
+                </div>
+            </div>
+            <div class="bottom">
+                <span>${place.oste_type}</span>
+                <span>${price}</span>
+            </div>
+        </article>
+    `
+}
+
+// Henter dataen og viser alle kortene på siden.
 async function start() {
     const bmoPlaces = await getData()
-    console.log(bmoPlaces)
+
+    // Find <main> på siden, det er dér kortene skal stå.
+    const main = document.querySelector("main")
+
+    // Lav HTML for hvert sted og saml det hele i én lang tekst.
+    let allCardsHTML = ""
+    for (let placeIndex = 0; placeIndex < bmoPlaces.length; placeIndex++) {
+        allCardsHTML = allCardsHTML + createCardHTML(bmoPlaces[placeIndex])
+    }
+
+    // Sæt alle kortene ind i <main> på én gang.
+    main.innerHTML = allCardsHTML
 }
-start()
 
-
-
+start();
