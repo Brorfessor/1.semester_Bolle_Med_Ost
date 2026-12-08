@@ -1,6 +1,3 @@
-/* =========================================
-   1. BRAND COLOR VARIABLES (Use across all pages)
-   ========================================= */
 :root {
     --bg-cream: #F7F1E5;
     --bg-card: #FFFFFF;
@@ -11,9 +8,7 @@
     --border-radius-pill: 50px;
 }
 
-/* =========================================
-   2. RESET & BASE PAGE SETUP
-   ========================================= */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -41,9 +36,7 @@ a {
     text-decoration: none;
 }
 
-/* =========================================
-   3. LOGO (TOP LEFT) & ORANGE PILL NAVBAR
-   ========================================= */
+
 .Logo {
     position: absolute;
     top: 15px;
@@ -83,9 +76,7 @@ a {
     background-color: rgba(255, 255, 255, 0.25);
 }
 
-/* =========================================
-   4. SHARED FOOTER WITH HOVER ANIMATION
-   ========================================= */
+
 footer {
     width: fit-content;
     background-color: var(--brand-orange);
@@ -109,9 +100,7 @@ footer a:hover {
     text-decoration: underline;
 }
 
-/* =========================================
-   5. MOBILE RESPONSIVENESS
-   ========================================= */
+
 @media (max-width: 900px) {
     .Logo {
         position: static;
