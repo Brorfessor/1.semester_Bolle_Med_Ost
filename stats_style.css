@@ -216,6 +216,59 @@ main {
 }
 
 
+/* =========================================================
+   SORTERINGSKNAPPER
+   ========================================================= */
+
+/* Rækken med knapper: samme bredde som kortene, så de flugter */
+.sort-bar {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 20px;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sort-title {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: var(--text-muted);
+}
+
+/* Knapperne ligger på række og hopper ned på en ny linje, når der ikke er plads */
+.sort-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* En almindelig knap: hvid "pille" */
+.sort-buttons button {
+    min-height: 44px;
+    padding: 0 18px;
+    border: 2px solid #EADCC6;
+    border-radius: var(--border-radius-pill);
+    background-color: var(--bg-card);
+    color: var(--text-dark);
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sort-buttons button:hover {
+    border-color: var(--brand-orange);
+}
+
+/* Den knap, der er valgt lige nu: orange */
+.sort-buttons button.active {
+    background-color: var(--brand-orange);
+    border-color: var(--brand-orange);
+}
+
+
 @media (max-width: 900px) {
     .Logo {
         position: static;
