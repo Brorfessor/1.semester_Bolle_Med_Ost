@@ -1,0 +1,149 @@
+/* ---------- Sidens indhold ---------- */
+.kort-side {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+    padding: 20px 25px;
+}
+
+.kort-intro h1 {
+    font-size: 2.4rem;
+    margin-bottom: 6px;
+}
+
+.kort-intro p {
+    max-width: 650px;
+    color: var(--text-muted);
+}
+
+/* Sidepanel og kort ved siden af hinanden */
+.kort-layout {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    margin-top: 24px;
+}
+
+/* ---------- Kortet ---------- */
+#kort {
+    height: 620px;
+    padding: 0;              /* .card fra style.css giver padding – ikke på kortet */
+    overflow: hidden;        /* runde hjørner fra .card også på kortbillederne */
+    position: relative;
+    z-index: 0;              /* holder Leaflets lag UNDER den faste navbar */
+}
+
+/* ---------- Sidepanel ---------- */
+.sidepanel {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 620px;
+}
+
+.sidepanel input,
+.sidepanel select {
+    padding: 10px 16px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--text-dark);
+    background-color: var(--bg-card);
+    border: 2px solid rgba(30, 30, 30, 0.12);
+    border-radius: var(--border-radius-pill);
+}
+
+.sidepanel input:focus,
+.sidepanel select:focus {
+    outline: none;
+    border-color: var(--brand-orange);
+}
+
+.antal {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* Listen over steder – ligner .card fra style.css */
+.stedliste {
+    list-style: none;
+    overflow-y: auto;        /* listen kan scrolle */
+    flex: 1;
+}
+
+.stedliste li {
+    background-color: var(--bg-card);
+    border-radius: var(--border-radius-card);
+    border-left: 6px solid var(--brand-orange);   /* farven sættes fra map.js */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.stedliste li:hover {
+    transform: translateX(4px);
+}
+
+.stedliste .navn { font-weight: 700; }
+.stedliste .info { font-size: 0.85rem; color: var(--text-muted); }
+
+/* ---------- Farveforklaring ---------- */
+.legende {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    font-size: 0.85rem;
+}
+
+.legende span { display: flex; align-items: center; gap: 6px; }
+
+.prik {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+/* Skal matche kategoriFarver i map.js */
+.prik--togo         { background-color: #FF642E; }
+.prik--siddepladser { background-color: #1E1E1E; }
+.prik--lukket       { background-color: #9E9E9E; }
+
+/* ---------- Markør på kortet ---------- */
+.ost-markoer {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 3px solid var(--bg-card);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+/* ---------- Popup på kortet ---------- */
+.leaflet-popup-content-wrapper {
+    border-radius: var(--border-radius-card);
+}
+
+.popup h3 { color: var(--brand-orange); margin-bottom: 2px; }
+.popup .score { font-size: 1.1rem; }
+.popup p { margin: 4px 0; }
+.popup a { color: var(--brand-orange); font-weight: 700; }
+.popup a:hover { text-decoration: underline; }
+
+/* Tabel med delkarakterer */
+.delkarakterer { border-collapse: collapse; margin: 6px 0; }
+.delkarakterer td,
+.delkarakterer th { padding: 2px 16px 2px 0; text-align: left; }
+.delkarakterer th { border-top: 1px solid #ddd; padding-top: 4px; }
+
+/* ---------- Mobil: kort under listen ---------- */
+@media (max-width: 800px) {
+    .kort-layout { grid-template-columns: 1fr; }
+    .sidepanel { height: auto; }
+    .stedliste { max-height: 260px; }
+    #kort { height: 450px; }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bollemap | Bolle med Ost</title>
+
+    <!-- 1) Leaflet: kort-biblioteket (CSS + JS hentes fra et CDN) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+    <!-- 2) Gruppens fælles template FØRST, derefter det der kun gælder kortet -->
+    <link href="style.css" rel="stylesheet">
+    <link href="map.css" rel="stylesheet">
+
+    <!-- 3) Kortets logik (map.js) – henter selv dataene fra BMO_data_map.csv -->
+    <script src="map.js" defer></script>
+</head>
+<body>
+
+<!-- Samme header som på Forside.html -->
+<header class="navbar">
+    <a class="Logo" href="index.html">
+        <img src="Logo/BMOLogo1.svg" alt="Bolle med Ost logo">
+    </a>
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="stats.html">Statistik</a></li>
+            <li><a href="map.html">Kort</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="about.html">Om os</a></li>
+            <li><a href="admin.html">Administration</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="kort-side">
+    <section class="kort-intro">
+        <h1>Bollemap</h1>
+        <p>
+            Vi har besøgt steder med bolle med ost i København, Aarhus, Faaborg og Slagelse –
+            og et par steder i udlandet. Find ud af, hvilke steder vi har testet tæt på dig.
+        </p>
+    </section>
+
+    <section class="kort-layout">
+        <!-- Sidepanel med søgning, filtre og liste -->
+        <aside class="sidepanel">
+            <input id="soeg" type="search" placeholder="Søg efter sted, bydel eller ost…">
+
+            <select id="byfilter">
+                <option value="alle">Alle byer</option>
+                <!-- Byerne bliver sat ind automatisk fra map.js -->
+            </select>
+
+            <select id="katfilter">
+                <option value="alle">Alle typer</option>
+                <!-- Kategorierne bliver sat ind automatisk fra map.js -->
+            </select>
+
+            <!-- Forklaring på markørfarverne (samme farver som i map.js) -->
+            <div class="legende">
+                <span><i class="prik prik--togo"></i>To go</span>
+                <span><i class="prik prik--siddepladser"></i>Siddepladser</span>
+                <span><i class="prik prik--lukket"></i>Lukket</span>
+            </div>
+
+            <!-- btn-primary kommer fra style.css -->
+            <button id="naerMig" class="btn-primary" type="button">📍 Vis steder nær mig</button>
+
+            <p id="antal" class="antal"></p>
+            <ul id="stedliste" class="stedliste"></ul>
+        </aside>
+
+        <!-- Selve kortet: Leaflet tegner kortet inde i denne div -->
+        <div id="kort" class="card"></div>
+    </section>
+</main>
+
+<!-- Samme footer som på Forside.html -->
+<footer>
+    <a href="https://www.instagram.com/bolle.med.ost/">@Bollemedost🫓</a>
+</footer>
+
+</body>
+</html>
