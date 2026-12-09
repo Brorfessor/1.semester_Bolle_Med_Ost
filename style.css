@@ -132,7 +132,7 @@ a {
     object-fit: contain;
 }
 
-.Show_Card_a {
+.Show_Card {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -143,36 +143,12 @@ a {
     padding: 20px;
 }
 
-.Show_Card_a p {
+.Show_Card p {
     max-width: 380px;
     display: block;
 }
 
-.Show_Card_a img {
-    width: 380px;
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-}
-
-.Show_Card_b {
-    display: flex;
-    flex-direction:row-reverse;
-    align-items: center;
-    justify-content: center;
-    gap: 40px;
-    flex-wrap: wrap;
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 20px;
-}
-
-.Show_Card_b p {
-    max-width: 380px;
-    display: block;
-}
-
-.Show_Card_b img {
+.Show_Card img {
     width: 380px;
     max-width: 100%;
     height: auto;
@@ -204,7 +180,6 @@ a {
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
-
 
 .btn-primary:hover {
     background-color: var(--brand-orange-hover);
