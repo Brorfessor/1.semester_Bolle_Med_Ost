@@ -1,41 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 <head>
     <meta charset="UTF-8">
-    <title>Bølle Med Ost</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolle med Ost</title>
     <link href="style.css" rel="stylesheet">
-
 </head>
 <body>
 
-<div class="Logo">
-    <img src="Billeder/BMO_logo.png">
+<header class="navbar">
+    <a class="Logo" href="index.html">
+        <img src="Billeder/BMO_logo.png" alt="Bolle med Ost logo">
+    </a>
+    <nav>
+        <ul class="nav-list">
+            <li><a href="Forside.html">Forside</a></li>
+            <li><a href="statistik.html">Statistik</a></li>
+            <li><a href="kort.html">Kort</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="om-os.html">Om os</a></li>
+            <li><a href="admin.html">Administration</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="Front_Show_Card">
+    <img src="Billeder/BMO_frontpage.avif" alt="Bolle med ost">
 </div>
 
-<nav class="main-nav" aria-label="Main navigation">
-    <a href="Forside.html" >Forside</a>
-    <a href="Statistik.html" >Statistik</a>
-    <a href="Kort.html">Kort</a>
-    <a href="Community.html">Community</a>
-    <a href="Om os.html">Om os</a>
-    <a href="Administration.html">Administration</a>
-</nav>
 
 
-<div class="tekstboks1">
-   <text> lorem ipsumlorem ipsum
-    lorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsum
-    lorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsum
-    lorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsum
-    lorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsum
-    lorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsum
-   </text>
-       <img src="Billeder/PREORDER_FOOD_SANDWICH_SOURDOUGH_CHEESE_BUTTER_NEW_DK.png">
+<div class="Show_Card_a">
+    <text> din mor er fed og grim</text>
+    <img src="Billeder/BMO_brie.avif" alt="Bolle med ost">
+</div>
+
+<div class="Show_Card_b">
+    <text> din far er bøs og luget heheheheheh</text>
+    <img src="Billeder/BMO_KAffe.avif" alt="Kaffe med ost">
+</div>
+
+<div class="button-row">
+    <button class="btn-primary">Send anmeldelse</button>
+    <a href="community.html" class="btn-primary">Læs mere</a>
 </div>
 
 <footer>
-    <a href="https://www.instagram.com/bolle.med.ost/?utm_source=ig_web_button_share_sheet">@Bollemedost🫓</a>
+    <a href="https://www.instagram.com/bolle.med.ost/">@Bollemedost🫓</a>
 </footer>
+
+<script src="Forside.js"></script>
 </body>
 </html>

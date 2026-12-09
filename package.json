@@ -1,8 +1,8 @@
 {
-  "name": "Bølle_Med_Ost",
+  "name": "Bolle_Med_Ost",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "Forside.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
