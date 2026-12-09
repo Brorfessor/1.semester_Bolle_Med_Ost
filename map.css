@@ -27,7 +27,7 @@
 /* ---------- Kortet ---------- */
 #kort {
     height: 620px;
-    padding: 0;              /* .card fra style.css giver padding – ikke på kortet */
+    padding: 0;              /* .card fra index_style.css giver padding – ikke på kortet */
     overflow: hidden;        /* runde hjørner fra .card også på kortbillederne */
     position: relative;
     z-index: 0;              /* holder Leaflets lag UNDER den faste navbar */
@@ -63,7 +63,7 @@
     color: var(--text-muted);
 }
 
-/* Listen over steder – ligner .card fra style.css */
+/* Listen over steder – ligner .card fra index_style.css */
 .stedliste {
     list-style: none;
     overflow-y: auto;        /* listen kan scrolle */

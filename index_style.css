@@ -54,11 +54,11 @@ a {
     transition: padding 0.35s ease, background-color 0.35s ease, box-shadow 0.35s ease;
 }
 
-.Logo {
+.logo {
     justify-self: start;
 }
 
-.Logo img {
+.logo img {
     height: 70px;
     width: auto;
     display: block;
@@ -96,7 +96,7 @@ a {
     box-shadow: 0 8px 20px rgba(30, 30, 30, 0.15);
 }
 
-.navbar.scrolled .Logo img {
+.navbar.scrolled .logo img {
     height: 36px;
 }
 
@@ -114,7 +114,7 @@ a {
     color: var(--bg-cream);
 }
 
-.Front_Show_Card{
+.front_show_card{
     display: flex;
     align-items: center;
     justify-content: center;
@@ -125,14 +125,14 @@ a {
     padding: 20px;
 }
 
-.Front_Show_Card img{
+.front_show_card img{
     width: 750px;
     max-width: 100%;
     height: auto;
     object-fit: contain;
 }
 
-.Show_Card_a {
+.show_card {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -143,37 +143,13 @@ a {
     padding: 20px;
 }
 
-.Show_Card_a p {
-    max-width: 380px;
+.show_card p {
+    max-width: 400px;
     display: block;
 }
 
-.Show_Card_a img {
-    width: 380px;
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-}
-
-.Show_Card_b {
-    display: flex;
-    flex-direction:row-reverse;
-    align-items: center;
-    justify-content: center;
-    gap: 40px;
-    flex-wrap: wrap;
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 20px;
-}
-
-.Show_Card_b p {
-    max-width: 380px;
-    display: block;
-}
-
-.Show_Card_b img {
-    width: 380px;
+.show_card img {
+    width: 400px;
     max-width: 100%;
     height: auto;
     object-fit: contain;
@@ -197,14 +173,16 @@ a {
     display: inline-block;
     background-color: var(--brand-orange);
     color: var(--text-dark);
+    font-family: inherit;
+    font-size: 1rem;
     font-weight: bold;
+    line-height: 1.6;
     padding: 10px 20px;
     border: none;
     border-radius: var(--border-radius-pill);
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
-
 
 .btn-primary:hover {
     background-color: var(--brand-orange-hover);
@@ -244,11 +222,11 @@ footer a:hover {
         padding: 12px;
     }
 
-    .Logo {
+    .logo {
         justify-self: center;
     }
 
-    .Logo img {
+    .logo img {
         height: 50px;
     }
 
@@ -271,7 +249,7 @@ footer a:hover {
         gap: 4px;
     }
 
-    .navbar.scrolled .Logo img {
+    .navbar.scrolled .logo img {
         height: 28px;
     }
 }
