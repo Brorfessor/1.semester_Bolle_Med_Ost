@@ -1,0 +1,49 @@
+@import url('shared.css');
+.community-layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:36px;align-items:start}
+.sidebar{display:grid;gap:20px}
+.sidebar h2{font-size:1.6rem}
+.sidebar button{width:100%;padding-left:12px;padding-right:12px;font-size:.78rem}
+.sidebar input{background:#fffaf0}
+.filter-bar{display:grid;grid-template-columns:minmax(0,1.5fr) 1fr 1fr;gap:12px;margin-bottom:20px}
+.filter-bar input,.filter-bar select{font-size:.75rem;padding:10px;margin-bottom:0}
+.filter-bar label{font-size:.65rem;color:var(--muted)}
+.post-card{padding:26px;margin-bottom:18px}
+.post-card h3{font-size:1.35rem;margin-bottom:12px}
+.post-card>.user-content{font-size:.87rem;color:#61594d;margin-bottom:22px}
+.post-bottom{position:relative;border-top:1px solid #e8e0d1;margin-top:20px;padding-top:15px;min-height:36px}
+.post-bottom>.quiet{position:absolute;top:16px;right:0}
+details summary{cursor:pointer;font-size:.75rem;font-weight:700;list-style:none;padding-right:70px;width:fit-content}
+details summary::-webkit-details-marker{display:none}
+details summary span{margin-left:8px;color:var(--orange-dark)}
+details[open] summary{margin-bottom:20px}
+.comment{border-left:2px solid #e3d5b9;padding:5px 0 5px 15px;margin-bottom:20px}
+.comment p{font-size:.83rem;color:#61594d;margin:9px 0}
+.comment .avatar{width:29px;height:29px}
+.comments form{margin-top:22px}
+.comments textarea{font-size:.85rem}
+.compose{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;background:#efe4cc;margin-top:45px;padding:36px}
+.compose h2{max-width:320px;font-size:2.4rem}
+.ratings-section{margin-top:70px}
+.ratings-section>p{color:var(--muted);font-size:.86rem;margin-top:-10px;margin-bottom:25px}
+.rating-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.rating-card{overflow:hidden}
+.place-art{height:160px;position:relative;display:flex;align-items:center;justify-content:center;background:#e8cf89;overflow:hidden}
+.place-art::before{content:'';position:absolute;width:135px;height:135px;border:1px solid #7d61334d;border-radius:50%;transform:translateX(-50px)}
+.place-art>span:first-child{font-family:Georgia,serif;font-style:italic;font-size:2.3rem;letter-spacing:-.05em;line-height:.95;transform:rotate(-9deg);color:#70502b}
+.art-1{background:#d9dfc9}.art-1>span:first-child{color:#506144}.art-2{background:#efccbb}.art-2>span:first-child{color:#87452f}
+.place-number{position:absolute;right:15px;bottom:10px;font-size:.65rem}
+.rating-content{padding:22px}
+.rating-content .eyebrow{font-size:.57rem;margin-bottom:6px}
+.rating-content h3{font-size:1.12rem;margin-bottom:9px}
+.rating-content>p:not(.eyebrow){font-size:.78rem;color:var(--muted)}
+.rating-average{border-top:1px solid var(--line);padding-top:15px;margin-top:20px}
+.rating-average>span:first-child{color:var(--orange-dark)}
+.rating-average strong{font-size:1.2rem;color:var(--ink)}
+.rating-average .muted{font-size:.68rem}
+.star-buttons{display:flex;gap:7px;margin-top:10px}
+.star{padding:2px;background:none;color:#b5aa92;font-size:1.7rem;border-radius:4px;line-height:1.4}
+.star.selected{color:var(--orange-dark)}
+.star:hover{background:#eee3c9;color:var(--orange-dark)}
+@media(max-width:1000px){.community-layout{grid-template-columns:minmax(0,1fr) 250px;gap:22px}.filter-bar{grid-template-columns:1fr 1fr}.search-label{grid-column:1/-1}.rating-grid{gap:14px}.rating-content{padding:16px}.compose{gap:30px}}
+@media(max-width:760px){.community-layout{grid-template-columns:1fr}.sidebar{grid-row:1;grid-template-columns:1fr}.sidebar>.panel:not(:first-child){display:none}.sidebar .warm{padding:22px}.sidebar form{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center}.sidebar form label{grid-column:1/-1}.sidebar form input{margin-bottom:0}.sidebar form button{margin:0}.rating-grid{grid-template-columns:1fr}.place-art{height:140px}.compose{grid-template-columns:1fr;padding:25px;gap:25px}.compose h2{font-size:2rem;max-width:100%}.post-card{padding:22px}.rating-content{padding:24px}.member-title{display:block}}
+@media(max-width:400px){.sidebar form{display:block}.sidebar form input{margin-bottom:12px}.filter-bar{gap:8px}.star-buttons{gap:10px}}
