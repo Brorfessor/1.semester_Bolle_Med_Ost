@@ -1,0 +1,21 @@
+{
+  "tool": "Built-in image_gen",
+  "purpose": "Forside illustrations based on the three original photographs",
+  "assets": [
+    {
+      "file": "BMO_frontpage_art.png",
+      "reference": "BMO_frontpage.avif",
+      "prompt": "Style-transfer for a Danish bolle med ost website. Create a polished hand-painted editorial food illustration, warm Scandinavian bakery aesthetic, simplified confident shapes with fine dark umber outlines, matte gouache and subtle paper grain, soft cream #F7F1E5, burnt orange #FF642E, golden cheese yellows and warm bread browns. Clearly an illustration rather than a photograph or photorealistic rendering. Retain the reference subjects and overall arrangement. No text, letters, logos, borders, watermarks, people, or additional food. Use a full-bleed illustration with a coherent background, generous breathing room around the main subjects and clean readable silhouettes. Reference is the source photo to reinterpret, not a style example. Square 1024x1024. Overhead still life of a dark seeded sourdough bun at lower right, three folded slices of pale yellow cheese at the upper part, a small round metal butter dish at left, all on one decorative cream-and-umber floral ceramic plate on a warm burnt-orange tabletop. Stylize the plate pattern elegantly instead of tiny photographic detail. Compose the entire plate comfortably within frame. Make the seed shapes and food forms appealing, tactile, hand drawn."
+    },
+    {
+      "file": "BMO_brie_art.png",
+      "reference": "BMO_brie.avif",
+      "prompt": "Style-transfer for a Danish bolle med ost website. Create a polished hand-painted editorial food illustration, warm Scandinavian bakery aesthetic, simplified confident shapes with fine dark umber outlines, matte gouache and subtle paper grain, soft cream #F7F1E5, burnt orange #FF642E, golden cheese yellows and warm bread browns. Clearly an illustration rather than a photograph or photorealistic rendering. Retain the reference subjects and overall arrangement. No text, letters, logos, borders, watermarks, people, or additional food. Use a full-bleed illustration with a coherent background, generous breathing room around the main subjects and clean readable silhouettes. Reference is the source photo to reinterpret, not a style example. Landscape 1536x1024. A rustic brown triangular sourdough bread roll at upper left, overlapping golden cheese slices to the right, a curl of butter at lower left and one pale wooden butter spreader across the foreground, on a simple white ceramic plate and light warm wooden tabletop. Retain this photographed arrangement while turning every surface into illustrated gouache forms. Omit the cropped background plate for a clean website illustration. Soft cream surroundings."
+    },
+    {
+      "file": "BMO_kaffe_art.png",
+      "reference": "BMO_KAffe.avif",
+      "prompt": "Style-transfer for a Danish bolle med ost website. Create a polished hand-painted editorial food illustration, warm Scandinavian bakery aesthetic, simplified confident shapes with fine dark umber outlines, matte gouache and subtle paper grain, soft cream #F7F1E5, burnt orange #FF642E, golden cheese yellows and warm bread browns. Clearly an illustration rather than a photograph or photorealistic rendering. Retain the reference subjects and overall arrangement. No text, letters, logos, borders, watermarks, people, or additional food. Use a full-bleed illustration with a coherent background, generous breathing room around the main subjects and clean readable silhouettes. Reference is the source photo to reinterpret, not a style example. Landscape 1536x1024. Straight overhead view of one terracotta coffee cup with a cream heart-shaped latte-art design on warm caramel coffee, centered in a larger glossy dark rust-red and cream saucer on a warm honey-brown slatted cafe tabletop. Show the complete saucer and subtle cup handle, simplify wood to broad painted shapes, give the illustration a warm cosy bakery mood. Match the same matte gouache editorial illustration style as a bread-and-cheese illustrated website series."
+    }
+  ]
+}

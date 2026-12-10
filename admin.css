@@ -1,0 +1,32 @@
+@import url('shared.css');
+.admin-container{padding-top:50px;padding-bottom:100px}
+.page-heading{margin-bottom:40px}
+.page-heading h1{font-size:clamp(2.6rem,5vw,4.5rem);margin-bottom:20px}
+.page-heading>p:last-child{color:var(--muted);font-size:.95rem}
+.login-panel{max-width:490px;margin:0 auto;background:var(--paper);padding:35px}
+.login-panel form{margin-top:24px}
+.login-panel button{width:100%}
+.demo-credentials{background:#f2ead9;padding:12px;border-radius:8px;font-size:.76rem!important;margin-top:22px}
+.admin-toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;gap:12px;font-size:.8rem}
+.status-dot{display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;margin-right:7px}
+.admin-tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);gap:10px;margin-bottom:35px;padding-bottom:15px}
+.admin-tabs button{background:transparent;color:var(--muted);font-size:.85rem}
+.admin-tabs button[aria-current=page]{background:var(--ink);color:var(--cream)}
+.admin-tabs button:hover{background:#e6ddcc;color:var(--ink)}
+.admin-container .stats-strip{margin-bottom:28px}
+.moderation-card{margin-bottom:18px}
+.moderation-card h3{margin-bottom:12px}
+.moderation-card .user-content{color:var(--ink);font-size:.95rem}
+.moderation-reason{font-size:.78rem!important;color:var(--orange-dark)!important}
+.section-heading label{width:200px}
+.section-heading select{font-size:.8rem;margin-bottom:0}
+.section-description{font-size:.88rem;color:var(--muted);max-width:760px;margin-bottom:24px}
+.member-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.member-card .byline{margin-bottom:24px;flex-wrap:wrap}
+.member-card h3{margin:0;font-size:1.1rem}
+.member-card .checkbox-label{font-size:.75rem;font-weight:400}
+.settings-form{max-width:750px}
+.settings-form .checkbox-label{margin-top:0;margin-bottom:25px}
+.settings-form>button{margin-top:20px}
+@media(max-width:1000px){.member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.admin-container{padding-top:32px}.member-grid{grid-template-columns:1fr}.admin-tabs{gap:3px}.admin-tabs button{font-size:.73rem;padding:10px 13px}.section-heading{flex-direction:column;align-items:stretch}.section-heading label{width:100%}.login-panel{padding:24px}.admin-toolbar{font-size:.73rem}}

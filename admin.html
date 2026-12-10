@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="da">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Administration | Bolle med Ost</title><link rel="stylesheet" href="admin.css"><script src="store.js" defer></script><script src="shared.js" defer></script><script src="admin.js" defer></script></head>
+<body data-page="admin">
+  <a class="skip-link" href="#main">Gå til indhold</a><header id="site-header"></header>
+  <main id="main" class="container admin-container">
+    <section class="page-heading"><p class="eyebrow">Administration · Housekeeping</p><h1>Pas på fællesskabet.</h1><p>Hold snakken god, giv medlemmerne titler, og hjælp de gode bidrag frem.</p></section>
+    <section id="login-panel" class="panel login-panel"><span class="small-icon" aria-hidden="true">↳</span><h2>Admin-login</h2><p>Dette er en lokal studieprototype. Login demonstrerer administrationsflowet og beskytter ikke rigtige data.</p><form id="login-form"><label for="username">Brugernavn</label><input id="username" name="username" autocomplete="username" required><label for="password">Adgangskode</label><input id="password" name="password" type="password" autocomplete="current-password" required><button type="submit">Log ind ↗</button></form><p class="demo-credentials">Prøv demoen: <strong>admin</strong> / <strong>bollemedost</strong></p><p id="login-error" class="error" role="alert"></p></section>
+    <div id="admin-dashboard" hidden>
+      <div class="admin-toolbar"><p><span class="status-dot"></span> Logget ind som demo-admin</p><button id="logout" class="button secondary">Log ud</button></div>
+      <div id="admin-stats" class="stats-strip"></div>
+      <nav class="admin-tabs" aria-label="Administrationsområder"><button data-section="moderation" aria-current="page">Moderation</button><button data-section="members">Medlemmer og titler</button><button data-section="settings">Automatisk filter</button></nav>
+      <section id="moderation-section"><div class="section-heading"><div><p class="eyebrow">Hold en god tone</p><h2>Moderation</h2></div><label>Vis indhold<select id="moderation-filter"><option value="attention">Kræver handling</option><option value="all">Alt indhold</option><option value="visible">Offentligt</option><option value="hidden">Skjult</option></select></label></div><div id="moderation-list"></div></section>
+      <section id="members-section" hidden><div class="section-heading"><div><p class="eyebrow">Menneskene bag snakken</p><h2>Medlemmer og titler</h2></div></div><p class="section-description">Giv en titel, vælg moderatorrollen, eller blokér et medlem fra at skrive. Moderatorrollen er en demotitel; administrationsadgang kræver demo-login.</p><div id="members-list" class="member-grid"></div></section>
+      <section id="settings-section" hidden><div class="section-heading"><div><p class="eyebrow">Lidt hjælp til den gode tone</p><h2>Automatisk filter</h2></div></div><form id="filter-form" class="panel settings-form"><label class="checkbox-label"><input id="filter-enabled" type="checkbox"> Send nye bidrag med filtrerede ord til moderation</label><label for="filter-words">Filtrerede ord (ét pr. linje)</label><textarea id="filter-words" rows="7" maxlength="2000"></textarea><p class="form-hint">Hele ord matches uanset store og små bogstaver. Gælder nye opslag, overskrifter og kommentarer. Eksisterende indhold ændres ikke.</p><button type="submit">Gem filter</button></form></section>
+    </div>
+  </main><div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+</body></html>

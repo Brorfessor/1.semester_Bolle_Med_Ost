@@ -1,0 +1,160 @@
+:root {
+    --bg-cream: #F7F1E5;
+    --bg-card: #FFFFFF;
+    --brand-orange: #FF642E;
+    --brand-orange-hover: #e55320;
+    --text-dark: #1E1E1E;
+    --text-muted: #555555;
+    --border-radius-pill: 50px;
+    --border-radius-card: 16px;
+    --butter-gold: #D4B562;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.front_show_card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.front_show_card img{
+    width: 750px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.show_card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.show_card p {
+    max-width: 400px;
+    display: block;
+}
+
+.show_card .text-frame {
+    padding: clamp(20px, 3vw, 28px);
+    border: 2px solid var(--butter-gold);
+    border-radius: var(--border-radius-card);
+    background: transparent;
+}
+
+.show_card img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* The generated food illustrations respond without shifting the layout. */
+.food-art {
+    display: block;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(89, 49, 18, 0.08);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .food-art:hover {
+        transform: translateY(-8px) rotate(-0.7deg) scale(1.02);
+        box-shadow: 0 20px 36px rgba(89, 49, 18, 0.18);
+    }
+
+    .show_card .food-art:hover {
+        transform: translateY(-6px) rotate(0.7deg) scale(1.025);
+    }
+}
+
+.food-art:active {
+    transform: scale(0.99);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .food-art {
+        transition: none;
+    }
+
+    .food-art:hover, .food-art:active {
+        transform: none !important;
+    }
+}
+
+.card {
+    background-color: var(--bg-card);
+    border-radius: var(--border-radius-card);
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin: 20px 0;
+    padding: 0 20px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--brand-orange);
+    color: var(--text-dark);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 1.6;
+    padding: 10px 20px;
+    border: none;
+    border-radius: var(--border-radius-pill);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-orange-hover);
+}
+
+@media (max-width: 460px) {
+    .tekstboks1 img {
+        width: 100%;
+    }
+}

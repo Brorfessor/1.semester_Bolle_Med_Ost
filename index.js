@@ -1,5 +1,8 @@
 const navbar = document.querySelector('.navbar');
 
-window.addEventListener('scroll', () => {
+function updateNavbar() {
     navbar.classList.toggle('scrolled', window.scrollY > 80);
-});
+}
+
+window.addEventListener('scroll', updateNavbar, { passive: true });
+updateNavbar();

@@ -1,0 +1,6 @@
+# Local IDE settings
+/.idea/
+
+# Local tests and development notes
+/tests/
+/DEVELOPMENT.md

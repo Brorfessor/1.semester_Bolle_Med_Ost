@@ -1,0 +1,33 @@
+/* Shared hero and seal for Community, Om os, and Statistik. */
+.hero{--ink:#30291f;--muted:#70685c;--orange:#ff642e;--orange-dark:#ad3510;--line:#ded6c6;--paper:#fffcf6;color:var(--ink);display:grid;grid-template-columns:1.05fr 1fr;gap:45px;align-items:center;padding:65px 0 58px;min-height:540px}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.66rem;font-weight:700;line-height:1.7;color:var(--orange-dark);margin-bottom:14px}
+.hero h1{margin:0 0 24px;font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.4rem,6.5vw,6rem);font-weight:400;letter-spacing:-.065em;line-height:1.12}
+.intro{max-width:440px;color:var(--muted);font-size:1.05rem;line-height:1.75;margin-bottom:28px}
+.hero-art{position:relative;min-width:0;display:flex;align-items:center;justify-content:center;aspect-ratio:1.17;border-radius:50% 50% 45% 45%;background:#efdfb8;margin:0 12px 0 20px;transform:rotate(-4deg);transition:transform .4s ease,background .4s ease}
+.hero-art::before{content:'';position:absolute;inset:16px;border:1px dashed #bda976;border-radius:50%}
+.hero-art img{position:relative;width:88%;height:auto;object-fit:contain;transform:rotate(4deg);filter:drop-shadow(0 20px 14px #493b2525);animation:hero-float 5s ease-in-out infinite;transition:scale .4s ease,filter .4s ease}
+@keyframes hero-float{0%,100%{transform:translateY(0) rotate(4deg)}50%{transform:translateY(-12px) rotate(6deg)}}
+@media(hover:hover){.hero-art:hover{transform:translateY(-4px) rotate(-2deg);background:#eddaa8}.hero-art:hover img{scale:1.07;filter:drop-shadow(0 28px 18px #493b2535)}}
+.hero-art:active img{scale:1.03}
+.round-label{position:absolute;z-index:1;right:-10px;top:0;width:128px;height:128px;display:block;border-radius:50%;color:var(--ink);transform:rotate(12deg);filter:drop-shadow(0 5px 0 #a43c191f);transition:transform .35s cubic-bezier(.2,.8,.2,1.3),filter .35s ease;user-select:none}
+.round-label svg{display:block;width:100%;height:100%;overflow:visible}
+.sticker-edge{fill:var(--orange);stroke:#de4c1b;stroke-width:.7;stroke-linejoin:round}
+.sticker-border{stroke:currentColor;stroke-width:.6;opacity:.5}
+.sticker-ring{transform-origin:64px 64px;animation:sticker-turn 45s linear infinite}
+.sticker-ring text{fill:currentColor;font:700 8.5px Arial,Helvetica,sans-serif;letter-spacing:1px}
+.sticker-heart{fill:currentColor}
+.sticker-name{fill:currentColor;font:italic 700 28px Georgia,'Times New Roman',serif;letter-spacing:-1.5px}
+.sticker-caption{fill:currentColor;font:700 5.6px Arial,Helvetica,sans-serif;letter-spacing:1px}
+@keyframes sticker-turn{to{transform:rotate(360deg)}}
+@media(hover:hover){.round-label:hover{transform:translateY(-3px) rotate(-6deg) scale(1.08);filter:drop-shadow(0 8px 0 #a43c1929)}.round-label:hover .sticker-ring{animation-play-state:paused}}
+.round-label:focus-visible{transform:rotate(-6deg) scale(1.06)}
+.round-label:active{transform:rotate(0) scale(.97)}
+.art-caption{position:absolute;bottom:15px;left:50%;transform:translateX(-50%) rotate(4deg);width:max-content;max-width:95%;padding:8px 18px;background:var(--paper);border:1px solid var(--line);font-size:.72rem;border-radius:6px;box-shadow:0 3px 0 #30291f0a}
+
+.hero .button{display:inline-flex;align-items:center;justify-content:center;gap:22px;border:1px solid transparent;border-radius:30px;background:var(--orange);color:var(--ink);font-weight:700;font-size:.88rem;padding:12px 23px;cursor:pointer;line-height:1.4;transition:background .15s,transform .15s}
+.hero .button:hover{background:#ff8257;transform:translateY(-1px)}
+.hero a:focus-visible{outline:3px solid #335f82;outline-offset:4px}
+@media(min-width:1500px){.hero{padding-top:85px;padding-bottom:80px}}
+@media(max-width:1000px){.hero{gap:20px}.hero-art{margin-left:0}.round-label{width:104px;height:104px}}
+@media(max-width:650px){.hero{grid-template-columns:1fr;padding:40px 0 30px;gap:25px}.hero-art{width:min(340px,90%);margin:0 auto}.hero h1{font-size:3.8rem}.intro{font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){.hero *,.hero::before,.hero *::before{transition:none!important;animation:none!important}.hero-art:hover{transform:rotate(-4deg)}.hero-art:hover img,.hero-art:active img{scale:1}.round-label:hover,.round-label:focus-visible,.round-label:active{transform:rotate(12deg)}}

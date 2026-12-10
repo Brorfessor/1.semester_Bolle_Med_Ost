@@ -3,18 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>bolle med ost</title>
-    <link href="index_style.css" rel="stylesheet">
+    <title>Velkommen | Bolle med Ost</title>
+    <link href="index.css" rel="stylesheet">
+    <link href="navbar.css" rel="stylesheet">
+<link href="footer.css" rel="stylesheet">
 </head>
-<body>
+<body class="has-navbar">
 
 <header class="navbar">
     <a class="logo" href="index.html">
-        <img src="Billeder/BMO_logo.png" alt="bolle med ost logo">
+        <img src="Billeder/BMOLogo_banner.svg" alt="bolle med ost logo">
     </a>
     <nav>
         <ul class="nav-list">
-            <li><a href="index.html">Forside</a></li>
+            <li><a href="index.html" aria-current="page">Forside</a></li>
             <li><a href="stats.html">Statistik</a></li>
             <li><a href="map.html">Kort</a></li>
             <li><a href="community.html">Community</a></li>
@@ -25,28 +27,43 @@
 </header>
 
 <div class="front_show_card">
-    <img src="Billeder/BMO_frontpage.avif" alt="Bolle med ost">
+    <img class="food-art" src="Billeder/BMO_frontpage_art.png" alt="Illustration af en bolle med kerner, ost og smør på en mønstret tallerken" width="1254" height="1254">
 </div>
 
 <div class="show_card">
-    <p> Her handler det hele om den perfekte bolle med ost. Find de bedste bagværk, læs hvad andre synes, og del din egen oplevelse. Du behøver ikke en konto, blot et brugernavn. </p>
-    <img src="Billeder/BMO_brie.avif" alt="Bolle med ost">
+    <p class="text-frame"> Velkommen til Danmarks mest seriøse side om noget, der egentlig ikke burde tages så seriøst: bollen med ost.<br>
+        Vi har samlet anmeldelser af boller med ost fra hele landet og gjort dem til overskuelige kort,<br>
+        så du kan sammenligne dem side om side.<br>
+        Her kan du se, hvem der har den sprødeste skorpe, den bedste ost og den mest lune modtagelse.<br>
+        Data er vores fag, og ost er vores lidenskab.<br> Velbekomme! </p>
+    <img class="food-art" src="Billeder/BMO_brie_art.png" alt="Illustration af en surdejsbolle, ost og smør med en smørkniv af træ" width="1536" height="1024" loading="lazy">
 </div>
 
 <div class="show_card">
-    <img src="Billeder/BMO_KAffe.avif" alt="Kaffe med ost">
-    <p> Her handler det hele om den perfekte bolle med ost. Find de bedste bagværk, læs hvad andre synes, og del din egen oplevelse. Du behøver ikke en konto, blot et brugernavn. </p>
+    <img class="food-art" src="Billeder/BMO_kaffe_art.png" alt="Illustration af en kop kaffe med hjerteformet latte art" width="1536" height="1024" loading="lazy">
+    <p class="text-frame"> <b>Hvad er en bolle med ost?</b><br>
+        En bolle med ost. Vi har ikke gjort det mere kompliceret end det. Det har bageren heller ikke.<br><br>
+        <b>Hvordan bliver bollerne bedømt?</b><br>
+        Vores anmeldere vurderer bl.a. bolle, ost og pris og giver en samlet score.<br>Alle anmeldelser kan sammenlignes direkte på kortene.<br><br>
+        <b>Hvad er den bedste bolle?</b><br>
+        Den, du spiser lige nu. Men vil du have et mere videnskabeligt svar, så tjek vores top-liste.<br>Data lyver ikke, og det gør vores anmeldere heller ikke.<br><br>
+        <b>Hvor kommer data fra?</b><br>
+        Fra en flok dedikerede anmeldere, der har ofret sig selv (og deres blodsukker) for at teste boller i hele Danmark.<br><br>
+        <b>Kan jeg foreslå et bageri?</b><br>
+        Ja tak! Vores anmeldere er altid sultne.
+    </p>
 </div>
 
 <div class="button-row">
-    <button class="btn-primary">Send anmeldelse</button>
-    <a href="community.html" class="btn-primary">Læs mere</a>
+    <a href="stats.html" class="btn-primary">Statistik</a>
+    <a href="map.html" class="btn-primary">Kort</a>
+    <a href="community.html" class="btn-primary">Community</a>
 </div>
 
-<footer>
-    <a href="https://www.instagram.com/bolle.med.ost/">@Bollemedost🫓</a>
+<footer class="site-footer">
+    <a href="https://www.instagram.com/bolle.med.ost/?utm_source=ig_web_button_share_sheet">@bollemedost</a>
 </footer>
 
-<script src="forside.js"></script>
+<script src="index.js"></script>
 </body>
 </html>

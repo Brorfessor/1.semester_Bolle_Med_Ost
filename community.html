@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community | Bolle med Ost</title>
+  <link rel="stylesheet" href="community.css">
+  <link rel="stylesheet" href="navbar.css">
+  <script src="store.js" defer></script>
+  <script src="shared.js" defer></script>
+  <script src="index.js" defer></script>
+  <script src="community.js" defer></script>
+<link href="footer.css" rel="stylesheet">
+</head>
+<body data-page="community">
+  <a class="skip-link" href="#main">Gå til indhold</a>
+  <header id="site-header"></header>
+  <main id="main" class="container">
+    <section class="hero">
+      <div><p class="eyebrow">Et fællesskab med god smag</p><h1>God ost.<br>Bedre selskab.</h1><p class="intro">Del dit yndlingssted, find din næste bolle med ost, og tag en bid af fællesskabet.</p><a class="button" href="#new-post">Start en samtale <span aria-hidden="true">↗</span></a></div>
+      <div class="hero-art">
+        <a class="round-label" href="#new-post" aria-label="Brød, smør, ost og fællesskab – kom med i snakken">
+          <svg viewBox="0 0 128 128" fill="none" aria-hidden="true" focusable="false">
+            <defs><path id="sticker-text-ring" d="M64 20a44 44 0 1 1 0 88a44 44 0 1 1 0-88Z"/></defs>
+            <polygon class="sticker-edge" points="64.00,2.00 69.68,6.28 76.10,3.19 80.84,8.50 87.73,6.72 91.34,12.85 98.45,12.45 100.79,19.17 107.84,20.16 108.83,27.21 115.55,29.55 115.15,36.66 121.28,40.27 119.50,47.16 124.81,51.90 121.72,58.32 126.00,64.00 121.72,69.68 124.81,76.10 119.50,80.84 121.28,87.73 115.15,91.34 115.55,98.45 108.83,100.79 107.84,107.84 100.79,108.83 98.45,115.55 91.34,115.15 87.73,121.28 80.84,119.50 76.10,124.81 69.68,121.72 64.00,126.00 58.32,121.72 51.90,124.81 47.16,119.50 40.27,121.28 36.66,115.15 29.55,115.55 27.21,108.83 20.16,107.84 19.17,100.79 12.45,98.45 12.85,91.34 6.72,87.73 8.50,80.84 3.19,76.10 6.28,69.68 2.00,64.00 6.28,58.32 3.19,51.90 8.50,47.16 6.72,40.27 12.85,36.66 12.45,29.55 19.17,27.21 20.16,20.16 27.21,19.17 29.55,12.45 36.66,12.85 40.27,6.72 47.16,8.50 51.90,3.19 58.32,6.28"/>
+            <circle class="sticker-border" cx="64" cy="64" r="53"/>
+            <g class="sticker-ring"><text><textPath href="#sticker-text-ring" textLength="276.46" lengthAdjust="spacing">BRØD · SMØR · OST · FÆLLESSKAB · </textPath></text></g>
+            <path class="sticker-heart" d="M64 43s-9-5-9-10a5 5 0 0 1 9-3a5 5 0 0 1 9 3c0 5-9 10-9 10Z"/>
+            <text class="sticker-name" x="64" y="72" text-anchor="middle">BMO</text>
+            <text class="sticker-caption" x="64" y="86" text-anchor="middle">MED KÆRLIGHED</text>
+          </svg>
+        </a>
+        <img src="Billeder/BMOLogo_sesam.svg" alt="En bolle med smør og ost"><span class="art-caption">En lille bolle. Et stort fællesskab.</span>
+      </div>
+    </section>
+    <div id="community-stats" class="stats-strip" aria-label="Fællesskabet i tal"></div>
+    <div class="community-layout">
+      <section aria-labelledby="forum-heading">
+        <div class="section-heading"><div><p class="eyebrow">Rundt om bordet</p><h2 id="forum-heading">Snakken går</h2></div><span class="tag">Forum</span></div>
+        <div class="filter-bar"><label class="search-label">Søg i samtaler<input id="post-search" type="search" placeholder="Et sted, en by, en god bolle …"></label><label>Kategori<select id="category-filter"><option value="">Alle kategorier</option><option>Anbefalinger</option><option>Spørgsmål</option><option>Bolle-snak</option></select></label><label>Sortering<select id="post-sort"><option value="new">Nyeste først</option><option value="comments">Mest snak</option></select></label></div>
+        <div id="post-list"></div>
+      </section>
+      <aside class="sidebar">
+        <section class="panel warm" aria-labelledby="profile-heading"><p class="eyebrow">Din plads ved bordet</p><h2 id="profile-heading">Hej, osteven!</h2><div id="member-status"></div><form id="join-form"><label for="member-name">Dit visningsnavn</label><input id="member-name" name="name" minlength="2" maxlength="30" required placeholder="Fx Bolleentusiasten"><button type="submit">Bliv en del af snakken</button></form></section>
+        <section class="panel"><span class="small-icon" aria-hidden="true">♡</span><h3>God stil smager bedst</h3><p>Tal pænt, del ærlige oplevelser, og hold reklamer og personoplysninger ude af snakken.</p><p>Opslag og kommentarer med filtrerede ord sendes til moderation. Du kan også anmelde indhold.</p><a class="text-link" href="about.html">Mød tanken bag BMO ↗</a></section>
+        <section class="panel"><p class="eyebrow">Sådan virker demoen</p><p>Indhold gemmes kun i denne browser. Prøv Administration for at moderere fællesskabet.</p></section>
+      </aside>
+    </div>
+    <section id="new-post" class="panel compose"><div><p class="eyebrow">Der er plads til din mening</p><h2>Hvad har du på hjerte?</h2><p>Et godt tip? Et vigtigt ostespørgsmål? Del det her.</p></div><form id="post-form"><label for="post-title">Overskrift</label><input id="post-title" name="title" required minlength="3" maxlength="100" placeholder="Hvor finder man den bedste BMO i København?"><label for="post-category">Kategori</label><select id="post-category" name="category"><option>Anbefalinger</option><option>Spørgsmål</option><option>Bolle-snak</option></select><label for="post-body">Dit opslag</label><textarea id="post-body" name="body" required minlength="5" maxlength="2000" rows="4" placeholder="Fortæl os mere …"></textarea><button type="submit">Del med fællesskabet ↗</button><p class="form-hint">Vælg først et visningsnavn. Filtreret indhold afventer godkendelse.</p></form></section>
+    <section class="ratings-section" aria-labelledby="ratings-heading"><div class="section-heading"><div><p class="eyebrow">Smagt af fællesskabet</p><h2 id="ratings-heading">En bolle værd at gå efter</h2></div><span class="tag">Brugerratings</span></div><p>Demosteder til at afprøve ratings. Giv 1–5 stjerner; du kan ændre din vurdering.</p><div id="rating-list" class="rating-grid"></div></section>
+  </main>
+  <footer class="site-footer">
+    <a href="https://www.instagram.com/bolle.med.ost/?utm_source=ig_web_button_share_sheet">@bollemedost</a>
+</footer><div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
