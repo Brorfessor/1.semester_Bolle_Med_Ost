@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistikker | Bolle med Ost</title>
+
+    <link href="stats.css" rel="stylesheet">
+    <link href="navbar.css" rel="stylesheet">
+    <script src="index.js" defer></script>
+
+<link href="footer.css" rel="stylesheet">
+</head>
+<body class="has-navbar">
+
+<header class="navbar">
+    <a class="logo" href="index.html">
+        <img src="Billeder/BMOLogo_banner.svg" alt="Bolle med ost – Forside">
+    </a>
+    <nav aria-label="Hovednavigation">
+        <ul class="nav-list">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="stats.html" aria-current="page">Statistik</a></li>
+            <li><a href="map.html">Kort</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="about.html">Om os</a></li>
+            <li><a href="admin.html">Administration</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero stats-hero" aria-labelledby="stats-heading">
+    <div>
+        <p class="eyebrow">Statistik · Smag sat i system</p>
+        <h1 id="stats-heading">God smag.<br>Gode data.</h1>
+        <p class="intro">Fra sprød skorpe til den helt rigtige ost. Sammenlign anmeldernes karakterer, sortér efter din favorit, og find din næste bolle med ost.</p>
+        <a class="button" href="#ratings">Se anmeldelserne ↗</a>
+    </div>
+    <div class="hero-art">
+        <a class="round-label" href="#ratings" aria-label="Se anmeldelser og karakterer">
+          <svg viewBox="0 0 128 128" fill="none" aria-hidden="true" focusable="false">
+            <defs><path id="sticker-text-ring" d="M64 20a44 44 0 1 1 0 88a44 44 0 1 1 0-88Z"/></defs>
+            <polygon class="sticker-edge" points="64.00,2.00 69.68,6.28 76.10,3.19 80.84,8.50 87.73,6.72 91.34,12.85 98.45,12.45 100.79,19.17 107.84,20.16 108.83,27.21 115.55,29.55 115.15,36.66 121.28,40.27 119.50,47.16 124.81,51.90 121.72,58.32 126.00,64.00 121.72,69.68 124.81,76.10 119.50,80.84 121.28,87.73 115.15,91.34 115.55,98.45 108.83,100.79 107.84,107.84 100.79,108.83 98.45,115.55 91.34,115.15 87.73,121.28 80.84,119.50 76.10,124.81 69.68,121.72 64.00,126.00 58.32,121.72 51.90,124.81 47.16,119.50 40.27,121.28 36.66,115.15 29.55,115.55 27.21,108.83 20.16,107.84 19.17,100.79 12.45,98.45 12.85,91.34 6.72,87.73 8.50,80.84 3.19,76.10 6.28,69.68 2.00,64.00 6.28,58.32 3.19,51.90 8.50,47.16 6.72,40.27 12.85,36.66 12.45,29.55 19.17,27.21 20.16,20.16 27.21,19.17 29.55,12.45 36.66,12.85 40.27,6.72 47.16,8.50 51.90,3.19 58.32,6.28"/>
+            <circle class="sticker-border" cx="64" cy="64" r="53"/>
+            <g class="sticker-ring"><text><textPath href="#sticker-text-ring" textLength="276.46" lengthAdjust="spacing">BRØD · SMØR · OST · FÆLLESSKAB · </textPath></text></g>
+            <path class="sticker-heart" d="M64 43s-9-5-9-10a5 5 0 0 1 9-3a5 5 0 0 1 9 3c0 5-9 10-9 10Z"/>
+            <text class="sticker-name" x="64" y="72" text-anchor="middle">BMO</text>
+            <text class="sticker-caption" x="64" y="86" text-anchor="middle">MED KÆRLIGHED</text>
+          </svg>
+        </a>
+        <img src="Billeder/BMOLogo_stats.svg" alt="Bolle med smør og ost sammen med et illustreret diagram over karakterer" width="1000" height="650">
+        <span class="art-caption">En god bolle. Alle detaljerne.</span>
+    </div>
+</section>
+
+<!-- Knapper til at sortere kortene. data-sort fortæller JavaScript, hvilket felt der skal sorteres efter. -->
+<section class="sort-bar" aria-label="Sortér kortene">
+    <span class="sort-title">Sortér efter</span>
+    <div class="sort-buttons">
+        <button type="button" data-sort="bmo_score" class="active">BMO-score</button>
+        <button type="button" data-sort="kit_score">KIT-score</button>
+        <button type="button" data-sort="bolle">Bolle</button>
+        <button type="button" data-sort="smor">Smør</button>
+        <button type="button" data-sort="ost">Ost</button>
+        <button type="button" data-sort="kaffe">Kaffe</button>
+        <button type="button" data-sort="sodt">Sødt</button>
+        <button type="button" data-sort="pris_bmo">Billigst</button>
+    </div>
+</section>
+
+<main id="ratings" aria-label="Anmeldelser og karakterer">
+
+</main>
+
+
+
+<footer class="site-footer">
+    <a href="https://www.instagram.com/bolle.med.ost/?utm_source=ig_web_button_share_sheet">@bollemedost</a>
+</footer>
+
+<script src="stats.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+@import url('hero.css');
+
+:root {
+    --bg-cream: #F7F1E5;
+    --bg-card: #FFFFFF;
+    --brand-orange: #FF642E;
+    --brand-orange-hover: #E55320;
+    --text-dark: #1E1E1E;
+    --text-muted: #555555;
+    --border-radius-pill: 50px;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.stats-hero {
+    width: min(1200px, calc(100% - 80px));
+    margin: 0 auto;
+}
+
+#ratings {
+    scroll-margin-top: 145px;
+}
+
+@media (max-width: 1000px) {
+    .stats-hero { width: calc(100% - 48px); }
+}
+
+@media (max-width: 650px) {
+    .stats-hero { width: calc(100% - 32px); }
+}
+
+
+.Logo {
+    position: absolute;
+    top: 15px;
+    left: 25px;
+}
+
+.Logo img {
+    width: 110px;
+    height: auto;
+    display: block;
+}
+
+.main-nav {
+    background-color: var(--brand-orange);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 6px 16px;
+    border-radius: var(--border-radius-pill);
+}
+
+.main-nav a {
+    padding: 8px 14px;
+    border-radius: var(--border-radius-pill);
+    font-weight: bold;
+    font-size: 0.95rem;
+    opacity: 0.85;
+    transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+
+/* =========================================================
+   KORT (bolle med ost-anmeldelser)
+   ========================================================= */
+
+/* Indholdsområdet: holder kortene i midten og stiller dem
+   i et gitter. Hvert kort er mindst 260px bredt, og der
+   kommer automatisk flere kolonner, når der er plads. */
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 40px;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* Selve kortet: hvid kasse med runde hjørner.
+   Indholdet stables lodret med lidt luft imellem. */
+.card {
+    background-color: var(--bg-card);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    box-shadow: 0 2px 0 #EADCC6;
+}
+
+/* Toppen: navn og bydel */
+.card .top h3 {
+    font-size: 1.4rem;
+    line-height: 1.2;
+}
+
+.card .top span {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* Scorerne: BMO og KIT ved siden af hinanden */
+.scores {
+    display: flex;
+    align-items: flex-end;
+    gap: 24px;
+}
+
+.score {
+    display: flex;
+    flex-direction: column;
+}
+
+.score .label {
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.score .value {
+    font-size: 1.6rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* Den første score (BMO) er den vigtigste, så den er størst og orange */
+.score:first-child .value {
+    font-size: 2.6rem;
+    color: var(--brand-orange);
+}
+
+/* De fem kategorier: 5 lige brede kolonner */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    border-top: 1px solid #EFE5D2;
+    padding-top: 12px;
+    text-align: center;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+}
+
+/* En streg mellem kolonnerne (alle undtagen den første) */
+.stat + .stat {
+    border-left: 1px solid #EFE5D2;
+}
+
+.stat .label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.stat .value {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Bunden: ostetype til venstre, pris til højre */
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.bottom span:last-child {
+    font-weight: bold;
+    color: var(--text-dark);
+}
+
+
+/* =========================================================
+   SORTERINGSKNAPPER
+   ========================================================= */
+
+/* Rækken med knapper: samme bredde som kortene, så de flugter */
+.sort-bar {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 20px;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sort-title {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: var(--text-muted);
+}
+
+/* Knapperne ligger på række og hopper ned på en ny linje, når der ikke er plads */
+.sort-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* En almindelig knap: hvid "pille" */
+.sort-buttons button {
+    min-height: 44px;
+    padding: 0 18px;
+    border: 2px solid #EADCC6;
+    border-radius: var(--border-radius-pill);
+    background-color: var(--bg-card);
+    color: var(--text-dark);
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sort-buttons button:hover {
+    border-color: var(--brand-orange);
+}
+
+/* Den knap, der er valgt lige nu: orange */
+.sort-buttons button.active {
+    background-color: var(--brand-orange);
+    border-color: var(--brand-orange);
+}
+
+
+@media (max-width: 900px) {
+    .Logo {
+        position: static;
+        display: flex;
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .main-nav {
+        margin: 15px auto;
+    }
+}

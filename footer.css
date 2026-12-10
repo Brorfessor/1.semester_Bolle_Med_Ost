@@ -1,0 +1,23 @@
+/* Shared public footer, matching Statistik. */
+.site-footer {
+    width: fit-content;
+    background-color: #FF642E;
+    display: flex;
+    justify-content: center;
+    padding: 12px 24px;
+    margin: 80px auto 20px auto;
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #1E1E1E;
+    border-radius: 6px;
+    transition: border-radius 0.7s ease, background-color 0.3s ease;
+}
+
+.site-footer:hover {
+    border-radius: 25px;
+    background-color: #E55320;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}

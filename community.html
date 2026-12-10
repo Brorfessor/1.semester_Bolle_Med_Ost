@@ -3,11 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Community · Bolle med ost</title>
+  <title>Community | Bolle med Ost</title>
   <link rel="stylesheet" href="community.css">
+  <link rel="stylesheet" href="navbar.css">
   <script src="store.js" defer></script>
   <script src="shared.js" defer></script>
+  <script src="index.js" defer></script>
   <script src="community.js" defer></script>
+<link href="footer.css" rel="stylesheet">
 </head>
 <body data-page="community">
   <a class="skip-link" href="#main">Gå til indhold</a>
@@ -46,6 +49,8 @@
     <section id="new-post" class="panel compose"><div><p class="eyebrow">Der er plads til din mening</p><h2>Hvad har du på hjerte?</h2><p>Et godt tip? Et vigtigt ostespørgsmål? Del det her.</p></div><form id="post-form"><label for="post-title">Overskrift</label><input id="post-title" name="title" required minlength="3" maxlength="100" placeholder="Hvor finder man den bedste BMO i København?"><label for="post-category">Kategori</label><select id="post-category" name="category"><option>Anbefalinger</option><option>Spørgsmål</option><option>Bolle-snak</option></select><label for="post-body">Dit opslag</label><textarea id="post-body" name="body" required minlength="5" maxlength="2000" rows="4" placeholder="Fortæl os mere …"></textarea><button type="submit">Del med fællesskabet ↗</button><p class="form-hint">Vælg først et visningsnavn. Filtreret indhold afventer godkendelse.</p></form></section>
     <section class="ratings-section" aria-labelledby="ratings-heading"><div class="section-heading"><div><p class="eyebrow">Smagt af fællesskabet</p><h2 id="ratings-heading">En bolle værd at gå efter</h2></div><span class="tag">Brugerratings</span></div><p>Demosteder til at afprøve ratings. Giv 1–5 stjerner; du kan ændre din vurdering.</p><div id="rating-list" class="rating-grid"></div></section>
   </main>
-  <footer id="site-footer"></footer><div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <footer class="site-footer">
+    <a href="https://www.instagram.com/bolle.med.ost/?utm_source=ig_web_button_share_sheet">@bollemedost</a>
+</footer><div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
 </body>
 </html>
